@@ -1,0 +1,12 @@
+{
+  "name": "sit725-5-1p",
+  "version": "1.0.0",
+  "description": "SIT725 5.1P - Books MVC",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
